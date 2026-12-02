@@ -1,4 +1,4 @@
-@@ -24,49 +24,49 @@
+## Sistema biblioteca
 
 Cada livro cadastrado representa um exemplar físico. Exemplares do mesmo título podem ser cadastrados separadamente. Um exemplar admite apenas um empréstimo ativo. O prazo é informado em cada operação, pois o enunciado não define um prazo fixo.
 
